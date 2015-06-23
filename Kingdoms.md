@@ -2,7 +2,7 @@
 * Drek'thar
 * Eastern Lands
 * Elenna
-* Evron
+* [Evron](https://github.com/ramsesoriginal/Ani/wiki/Evron)
 * Krazak
 * Middle Kingdom
 * Mïee
