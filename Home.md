@@ -22,7 +22,7 @@ You will find everything related to Ani here, enjoy digging deeper!
 * Outstanding Places
 
 ## Politics
-* Kingdoms
+* [Kingdoms](https://github.com/ramsesoriginal/Ani/wiki/Kingdoms)
 * Global Groups
 * Free Folk
 * Big Cities
