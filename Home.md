@@ -1,5 +1,7 @@
 # Welcome to **Ani**!
 
+![Simple Geographic Map](https://raw.githubusercontent.com/ramsesoriginal/Ani/master/Maps/Global/SimpleGeography.jpg)
+
 You will find everything related to Ani here, enjoy digging deeper!
 
 ## General
